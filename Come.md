@@ -1,1 +1,0 @@
-https://www.biblegateway.com/passage/?search=Revelation%2022&version=NIV
