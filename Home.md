@@ -1,11 +1,30 @@
-Welcome to the AlphaClaw wiki!
+# Make a Wiki Page
 
-<!-- alphaclaw-contributor-workspace:v1 -->
-## Contributor workspace
+**Goal: make two pages.**
 
-For the low-friction AlphaClaw / Docent contribution path, start at [[Contributor Workspace|Contributor-Workspace]].
+Open source means people can see a project, learn from it, use it, change it, and share it under a license.
 
-<!-- alphaclaw-beginner-start:v1 -->
-## New to open-source development?
+A **license** is the permission slip. AlphaClaw uses the **MIT License**. MIT lets people use, copy, change, and share the work, even for business. Copies or large parts must keep the copyright and MIT notice.
 
-Start with [[Start Here|Start-Here]]. The beginner tutorial asks you to make two Wiki pages.
+Other common licenses:
+- **Apache 2.0:** like MIT, with extra patent rules.
+- **GPL:** shared changed versions usually must stay open under the GPL.
+- **BSD:** broad permission, similar to MIT.
+
+## Before you write
+
+This Wiki is public. Do not post passwords, private messages, personal information, or anything you do not have the right to share.
+
+If Gemini helps, ask: **“Make these thoughts into a short Wiki page. Keep my meaning. Do not add facts.”**
+
+Read the result before you save it. GitHub keeps a history of who changed each page.
+
+## [Make a page →](https://github.com/PaulTiffany/AlphaClaw/wiki/_new)
+
+1. Sign in to GitHub.
+2. Add a short title and a few useful sentences.
+3. Click **Save Page**.
+4. Click **Home** in the Wiki list.
+5. Do it again.
+
+Come back here whenever you want to make another page.
